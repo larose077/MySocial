@@ -19,7 +19,7 @@ To get a local copy of this project, follow these steps:
 1. Clone the repository:
 
    ```bash
-   git clone git@github.com:larose077/Figma_Html-CSS_Projet1_Ariane_O.git
+   git clone git@github.com:larose077/MySocial.git
    ```
 
 2. Navigate to the project directory:
