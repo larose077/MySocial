@@ -30,10 +30,6 @@ To get a local copy of this project, follow these steps:
 
 3. Open the project folder in hyour preferred code editor.
 
-   ```bash
-   This is just a test hahahahahahahaha
-   ```
-
 ## Usage
 
 To view the website:
