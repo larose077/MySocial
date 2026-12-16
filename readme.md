@@ -28,7 +28,11 @@ To get a local copy of this project, follow these steps:
    cd MySocial
    ```
 
-3. Open the project folder in your preferred code editor.
+3. Open the project folder in hyour preferred code editor.
+
+   ```bash
+   This is just a test hahahahahahahaha
+   ```
 
 ## Usage
 
